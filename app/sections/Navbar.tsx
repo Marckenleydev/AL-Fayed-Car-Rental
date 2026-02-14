@@ -39,17 +39,19 @@ export function Navbar() {
     >
       <div className="max-w-[1400px] mx-auto px-6 lg:px-10 h-[64px] flex items-center justify-between">
         {/* Logo */}
-        <Link
-          href="/"
+        <a
+        
+          href=""
           className="text-white text-[18px] tracking-[0.12em] uppercase font-light"
         >
           IFM Luxury Car
-        </Link>
+        </a>
 
         {/* Desktop Nav */}
         <nav className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
-            <Link
+            <a
+            
               key={link.label}
               href={link.href}
               className={`text-[12px] tracking-[0.08em] uppercase transition-colors duration-200 ${
@@ -59,18 +61,18 @@ export function Navbar() {
               }`}
             >
               {link.label}
-            </Link>
+            </a>
           ))}
         </nav>
 
         {/* Right Buttons */}
         <div className="hidden lg:flex items-center gap-3 flex-shrink-0">
-          <Link href="/login" className="px-5 py-2 border border-white/30 rounded-full text-white text-[11px] tracking-[0.12em] uppercase hover:bg-white/10 transition-all duration-200">
+          <a  href="/login" className="px-5 py-2 border border-white/30 rounded-full text-white text-[11px] tracking-[0.12em] uppercase hover:bg-white/10 transition-all duration-200">
             Log In
-          </Link>
-          <Link href="/vehicles" className="px-5 py-2 bg-white text-black text-[11px] font-semibold tracking-[0.12em] uppercase rounded-full hover:bg-white/88 transition-colors duration-200">
+          </a>
+          <a  href="/vehicles" className="px-5 py-2 bg-white text-black text-[11px] font-semibold tracking-[0.12em] uppercase rounded-full hover:bg-white/88 transition-colors duration-200">
             Book now
-          </Link>
+          </a>
         </div>
 
         {/* Mobile Hamburger */}
@@ -104,7 +106,8 @@ export function Navbar() {
       >
         <div className="px-6 py-4 flex flex-col gap-4">
           {navLinks.map((link) => (
-            <Link
+            <a
+            
               key={link.label}
               href={link.href}
               className={`text-[13px] tracking-[0.1em] uppercase ${
@@ -115,17 +118,19 @@ export function Navbar() {
               onClick={() => setMenuOpen(false)}
             >
               {link.label}
-            </Link>
+            </a>
           ))}
 
           <div className="flex gap-4 pt-2 border-t border-white/10">
             <Link
+             
               href="/login"
               className="px-5 py-2 border border-white/30 rounded-full text-white text-[11px] tracking-[0.12em] uppercase hover:bg-white/10 transition-all duration-200"
             >
               Log In
             </Link>
             <Link
+             
               href="/vehicles"
               className="px-5 py-2 bg-white text-black text-[11px] font-semibold tracking-[0.12em] uppercase rounded-full hover:bg-white/88 transition-colors duration-200"
             >

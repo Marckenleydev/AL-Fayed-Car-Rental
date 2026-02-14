@@ -49,7 +49,9 @@ function StatRow({ stat, index, inView }: { stat: typeof stats[0]; index: number
   );
 }
 
-export default function StratosAboutPage() {
+export default function AboutPage() {
+ 
+
   const hero    = useInView(0.05);
   const story   = useInView(0.1);
   const why     = useInView(0.1);
