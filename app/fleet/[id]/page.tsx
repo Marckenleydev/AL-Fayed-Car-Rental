@@ -236,7 +236,7 @@ function BookingWidget({ car }: { car: Car }) {
 function RelatedCard({ car }: { car: Car }) {
   const [hov, setHov] = useState(false);
   return (
-    <Link href={`/fleet/${car.id}`}
+    <a href={`/fleet/${car.id}`}
       onMouseEnter={() => setHov(true)} onMouseLeave={() => setHov(false)}
       className={`flex flex-col border rounded-xl overflow-hidden transition-all duration-400 ${hov ? "border-white/22 bg-[#161616] -translate-y-1 shadow-xl shadow-black/50" : "border-white/8 bg-[#111111]"}`}
     >
@@ -252,7 +252,7 @@ function RelatedCard({ car }: { car: Car }) {
           <span className="text-white/40 text-[10px] tracking-[0.12em] uppercase">{car.category}</span>
         </div>
       </div>
-    </Link>
+    </a>
   );
 }
 

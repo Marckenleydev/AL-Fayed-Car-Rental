@@ -180,7 +180,7 @@ function CarCard({ car, index, inView, featured = false }: { car: Car; index: nu
 
         {/* ── CTA button ── */}
         <div className="px-5 py-4 mt-auto">
-          <Link
+          <a
             href={car.available ? `/fleet/${car.id}` : "#"}
             className={`w-full flex items-center justify-center py-3 rounded-sm text-[10.5px] font-medium tracking-[0.2em] uppercase transition-all duration-300 ${
               !car.available
@@ -191,7 +191,7 @@ function CarCard({ car, index, inView, featured = false }: { car: Car; index: nu
             }`}
           >
             {!car.available ? "Unavailable" : featured || index === 0 ? "Select Vehicle" : "View Details"}
-          </Link>
+          </a>
         </div>
       </div>
     </div>

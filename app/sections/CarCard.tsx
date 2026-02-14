@@ -127,7 +127,7 @@ export function CarCard({
 
         {/* ── CTA button ── */}
         <div className="px-5 py-4">
-          <Link
+          <a
             href={`/fleet/${car.id}`}
             className={`w-full flex items-center justify-center gap-2 py-3 rounded-sm text-[11px] font-medium tracking-[0.2em] uppercase transition-all duration-300 ${
               index === 0
@@ -149,7 +149,7 @@ export function CarCard({
                 d="M17 8l4 4m0 0l-4 4m4-4H3"
               />
             </svg>
-          </Link>
+          </a>
         </div>
       </div>
     </div>
