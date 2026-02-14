@@ -41,7 +41,7 @@ export function Navbar() {
         {/* Logo */}
         <a
         
-          href=""
+          href="/"
           className="text-white text-[18px] tracking-[0.12em] uppercase font-light"
         >
           IFM Luxury Car
