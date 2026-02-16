@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation"; // ✅ Import usePathname
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about-us" },
-  { label: "Vehicles", href: "/vehicles" },
+  { label: "Our Fleet", href: "/vehicles" },
   { label: "Blog", href: "/blog" },
   { label: "Contact Us", href: "/contact-us" },
 ];
@@ -122,20 +122,20 @@ export function Navbar() {
           ))}
 
           <div className="flex gap-4 pt-2 border-t border-white/10">
-            <Link
+            <a
              
               href="/login"
               className="px-5 py-2 border border-white/30 rounded-full text-white text-[11px] tracking-[0.12em] uppercase hover:bg-white/10 transition-all duration-200"
             >
               Log In
-            </Link>
-            <Link
+            </a>
+            <a
              
               href="/vehicles"
               className="px-5 py-2 bg-white text-black text-[11px] font-semibold tracking-[0.12em] uppercase rounded-full hover:bg-white/88 transition-colors duration-200"
             >
               Book now
-            </Link>
+            </a>
           </div>
         </div>
       </div>
