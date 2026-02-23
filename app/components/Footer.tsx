@@ -72,12 +72,12 @@ export default function Footer() {
               className="inline-block text-white font-bold text-[18px] tracking-[0.06em] mb-5 italic"
               style={{ fontFamily: "'Helvetica Neue', Arial, sans-serif" }}
             >
-              IFM Luxury Car
+              Imperial Car Rental
             </Link>
 
             {/* Description */}
             <p className="text-white/38 text-[12.5px] leading-[1.85] mb-8 max-w-[220px]">
-              IFM Luxury Car — Your trusted partner for an extraordinary vehicles, making
+              Imperial Car Rental — Your trusted partner for an extraordinary vehicles, making
               your journey comfortable and memorable.
             </p>
 

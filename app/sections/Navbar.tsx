@@ -44,7 +44,7 @@ export function Navbar() {
           href="/"
           className="text-white text-[18px] tracking-[0.12em] uppercase font-light"
         >
-          IFM Luxury Car
+          Imperial Car Rental
         </a>
 
         {/* Desktop Nav */}
