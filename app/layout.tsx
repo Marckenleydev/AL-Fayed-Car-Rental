@@ -4,8 +4,8 @@ import "./globals.css";
 
 
 export const metadata: Metadata = {
-  title: "Imperial Car Rental",
-  description: "Imperial Car Rental Service - Premium luxury car rental experience",
+  title: "AL Fayed Car Rental",
+  description: "AL Fayed Car Rental Service - Premium luxury car rental experience",
 };
 
 export default function RootLayout({

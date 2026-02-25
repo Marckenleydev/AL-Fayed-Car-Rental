@@ -44,7 +44,7 @@ export function Navbar() {
           href="/"
           className="text-white text-[18px] tracking-[0.12em] uppercase font-light"
         >
-          Imperial Car Rental
+          AL Fayed Car Rental
         </a>
 
         {/* Desktop Nav */}
